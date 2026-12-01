@@ -1,0 +1,47 @@
+#SECTION - 01/12/26
+
+#NOTE - Para aprender mais sobre banco de dados, tem o curso "Administrador de Banco de Dados"
+
+#NOTE - A partir de hoje, pararemos de utilizar o app.py
+
+#NOTE - instalamos o django pelo comando "pip install django"
+
+#NOTE - Metade do desenvolvimento de um sistema Django é realizada por meio do terminal (CMD ou PowerShell)
+
+#NOTE - Sempre que formos criar um novo projeto do django, utilizamos o comando:
+
+#ANCHOR - django-admin startproject config .
+
+#NOTE - A parte "config" do comando é o nome da pasta que sera gerada ja o "." define a pasta onde sera gerada
+
+#NOTE - Os programas a partir de agora não serão mais executados com o 'shift' + 'f5' ou o botão 'play'
+
+#NOTE - Para se executar agora, nos iniciaremos o servidor do programa e utilizamos o navegador para rodar ele
+
+#NOTE - Para iniciarmos o servidor, utilizamos o comando "py manage.py runserver"
+
+#NOTE - Diferente do Flask, não testamos pelo site "http://localhost:5000/", nos testamos pelo "http://localhost:8000/"
+
+#NOTE - Este programa utilizara o SQlite que ja vem baixado junto do python
+
+#NOTE - Ele esta sendo escolhido pois o SQlite e o MySQL são gratuitas as licensas
+
+#NOTE - Pediremos para o Django baixar e c
+
+#NOTE - Entidades, Atibutos e as tupkas
+
+#NOTE - Para preparar as alterações de um banco, devemos usar o comando "py manage.py makemigrations"
+
+#NOTE - Para aplicar as mudanças, utilizamos o comando "py manage.py migrate"
+
+#NOTE - Um programa de manipulação de banco de dados é o "Workbent", mas para este programa utilizaremos a seguinte extensão do VsCode:
+
+#ANCHOR - DatabaseClient
+
+#NOTE - Para o painel administrativo, temos a ideia de 3 niveis, o administrador, os moderadores (Que tem boa parte dos poderes do admin), e o usuario final
+
+#NOTE - para criar o Administrador | Super usuario, devemos usar o comando
+
+#NOTE - Acesso do banco de dados: (Username = admin | email = admin@admin.com | Password = admin123)
+
+#NOTE - O projeto tera 2 aplicações, uma de login e outra de cadastro de eventos
