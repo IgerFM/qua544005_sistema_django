@@ -45,3 +45,17 @@
 #NOTE - Acesso do banco de dados: (Username = admin | email = admin@admin.com | Password = admin123)
 
 #NOTE - O projeto tera 2 aplicações, uma de login e outra de cadastro de eventos
+
+#SECTION - 26/12/02
+
+#NOTE - Os aplicativos dentro do Django podem ser guardados dentro da pasta "apps"
+
+#NOTE - não precisa dar cd no terminal do cmd
+
+#NOTE - para criar um app, nos usamos o comando:
+
+#ANCHOR - py manage.py startapp nome_do_app ./apps/nome_do_app
+
+#NOTE - Criamos a pasta template dentro de cada app
+
+#NOTE - A rota que criavamos no app.py acabou virando o arquivo urls.py dentro da pasta do app
