@@ -59,3 +59,9 @@
 #NOTE - Criamos a pasta template dentro de cada app
 
 #NOTE - A rota que criavamos no app.py acabou virando o arquivo urls.py dentro da pasta do app
+
+#SECTION - 26/12/03
+
+#NOTE - Diferente do flask, no django os formularios precisam do seguinte codigo jinja
+
+#ANCHOR - {% csrf_token %}

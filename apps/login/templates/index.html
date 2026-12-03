@@ -8,10 +8,10 @@
                 <figure class="d-flex justify-content-center mt-5"> <!--TODO - Devo arrumar esta imagem / video-->
                     <!-- Fonte: https://iconscout.com/lottie-animation/stephen-hawking-animation_13166508 -->
                     <!-- <video src="{% static 'videos/StHa.mp4' %}" alt="logo" class="img-logo img-fluid" style="width: 500px; height: 500px;"> -->
-                    <!-- <img src="{% static 'img/blackhole.png' %}" alt="logo" class="img-logo img-fluid"> -->
-                    <video class="img-logo mw-100" style="width: 500px; height: 500px;" autoplay loop muted playsinline>
-                        <source src="{% static 'videos/StHa.mp4' %}" type="video/mp4">
-                    </video>
+                    <img src="{% static 'img/swt.gif' %}" alt="logo" class="img-thumbnail img-fluid rounded" style="width: 500px;" autoplay loop playsinline>
+                    <!-- <video class="img-logo mw-100" style="width: 500px; height: 500px;" autoplay loop muted playsinline> -->
+                        <!-- <source src="{% static 'videos/StHa.mp4' %}" type="video/mp4"> -->
+                    <!-- </video> -->
                 </figure>
                 <h1 class="d-flex justify-content-center mb-5">
                     Event Horizon
@@ -35,7 +35,7 @@
                         </button>
                     </div>
                     <p class="mt-3">
-                        Não possui cadastro? <a href="">Cadastre-se</a>
+                        Não possui cadastro? <a href="{% url 'novo_usuario' %}">Cadastre-se</a>
                     </p>
                 </form>
             </div>
