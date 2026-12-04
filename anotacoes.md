@@ -65,3 +65,11 @@
 #NOTE - Diferente do flask, no django os formularios precisam do seguinte codigo jinja
 
 #ANCHOR - {% csrf_token %}
+
+#SECTION - 26/12/04
+
+#NOTE - Hoje criaremos uma classe nova no banco de dados
+
+#NOTE - Isso é feito por meio dos arquivos "models.py" que são gerados pelo jinja
+
+#NOTE - Se deve utilizar o "models" do respecitivo modulo a ser gerado

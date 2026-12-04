@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'apps.login', #ANCHOR - Adicionamos o app "login" que esta dentro da pasta "apps"
+    'apps.eventos', #ANCHOR - Todo novo app deve ser adicionado aqui assim
 ]
 
 MIDDLEWARE = [
