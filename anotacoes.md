@@ -73,3 +73,7 @@
 #NOTE - Isso é feito por meio dos arquivos "models.py" que são gerados pelo jinja
 
 #NOTE - Se deve utilizar o "models" do respecitivo modulo a ser gerado
+
+#SECTION - 26/12/08
+
+#NOTE - Caso este projeto ou qualquer outro fosse feito no My SQL, dele deveria ter a chave de autenticação do banco de dados em uma variavel de ambiente
