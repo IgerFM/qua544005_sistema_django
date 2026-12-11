@@ -77,3 +77,9 @@
 #SECTION - 26/12/08
 
 #NOTE - Caso este projeto ou qualquer outro fosse feito no My SQL, dele deveria ter a chave de autenticação do banco de dados em uma variavel de ambiente
+
+#SECTION - 26/12/11
+
+#NOTE - o comando "py manage.py makemigrations" prepara o python para receber o codigo do models dentro do banco de dados
+]
+#NOTE - O comando "py manage.py migrate" executa os comandos SQL por meio do python
