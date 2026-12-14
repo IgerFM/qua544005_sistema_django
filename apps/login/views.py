@@ -6,16 +6,17 @@ from django.contrib.auth import authenticate, login as auth_login, logout as aut
 def index(request):
     #REVIEW - Revisar a view abaixo
     if request.method == 'POST':
-        if request.user.is_authenticated:
-            return redirect('home')
+        #if request.user.is_authenticated:
+            #return redirect('home')
         
         username = request.POST.get('username','').strip()
         password = request.POST.get('password','')
         user = authenticate(request,username=username, password=password)
         
-        #if user is not None:
-            #auth_login(request, user)
-            #return redirect('home')
+        if user is not None:
+            auth_login(request, user)
+            return redirect('home')
+        
         return render(request, 'index.html', {
             'error': "Nome do usuário ou senha invalidos"
         })

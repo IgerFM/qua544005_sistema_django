@@ -81,5 +81,6 @@
 #SECTION - 26/12/11
 
 #NOTE - o comando "py manage.py makemigrations" prepara o python para receber o codigo do models dentro do banco de dados
-]
+
 #NOTE - O comando "py manage.py migrate" executa os comandos SQL por meio do python
+
