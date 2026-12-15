@@ -2,26 +2,38 @@
 {% block title %}Home Page{% endblock %}
 {% block content %}
     <main>
-        <div class="row mt-5">
+        <div class="row mt-5 g-4">
             <h1>Olá, {{ user.username }}, bem vindo!!</h1>
         </div>
         <hr>
         <div class="row mt-5">
             <h2>Lista de eventos</h2>
-            <ul>
-                {% for evento in eventos %}
-                    <li>
-                        {{ evento.codigo_evento }} |
-                        {{ evento.nome }} |
-                        {{ evento.local }} |
-                        {{ evento.data_evento|date:"d/m/Y" }} |
-                        {{ evento.horario }} | 
-                        <a href="{% url 'alterar_evento' evento.codigo_evento %}">Alterar</a>
-                    </li>
-                {% empty %}
-                    <li>Nenhum evento cadastrado.</li>
-                {% endfor %}
-            </ul>
+            {% for evento in eventos %}
+                <div class="card align-items-center text-bg-dark mt-5 mb-3" style="width: 18rem;">
+                        <div class="card text-center h-100 mb-3" style="width: 18rem;">
+                            <div class="card-header">
+                                {{ evento.nome }} <hr>
+                                <figcaption class="blockquote-footer mb-0">ID: <cite title="id_evento">{{ evento.codigo_evento }}</cite></figcaption>
+                            </div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    {{ evento.local }}
+                                </li>
+                                <li class="list-group-item">
+                                    {{ evento.data_evento|date:"d/m/Y" }} | {{ evento.horario }}
+                                </li>
+                            </ul>
+                            <div class="card-footer text-body-secondary">
+                                <div class="btn-group" role="group" aria-label="Basic mixed styles example">
+                                    <a href="{% url 'alterar_evento' evento.codigo_evento %}" class="btn btn-warning">Alterar</a>
+                                    <a href="{% url 'excluir_evento' evento.codigo_evento %}" class="btn btn-danger">Excluir</a>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            {% empty %}
+            <li class="col-12">Nenhum evento cadastrado.</li>
+            {% endfor %}
         </div>
     </main>
 {% endblock %}
