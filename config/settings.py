@@ -27,7 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
-    'https://igor-vitor-sistema-django.onrender.com/',
+    'igor-vitor-sistema-django.onrender.com',
 ]
 
 

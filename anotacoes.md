@@ -84,3 +84,10 @@
 
 #NOTE - O comando "py manage.py migrate" executa os comandos SQL por meio do python
 
+#SECTION - 26/12/15
+
+#NOTE - Dentro do Render, diferente do Flask que roda na app.py, no Django por rodar de outra forma, ele possui um Start Command diferente
+
+#ANCHOR - Comando Render para o Flask: gunicorn app:app
+
+#ANCHOR - Comando Render para o Django: gunicorn config.wsgi:application
